@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Krematorium VSS - Další informace o fetchovani a lynchovani mrtvol</title>
+</head>
+<body class="bodyhl">
+    <header class="headerhl">
+        <img src="Logo.jpg" alt="Logo Krematoria VSS" class="logohl">
+    </header>
+
+    <main class="containerhl">
+        <h1 class="h1hl">Další informace</h1>
+        <div class="pozadihl">
+            <p class="phl">Na této stránce najdete přehled všech stránek webu Krematoria VSS.</p>
+            <p class="phl">Zadejte e-mail, který se uloží do seznamu. Uložené adresy můžete kdykoliv smazat.</p>
+        </div>
+
+        <section class="email-manager" aria-labelledby="email-heading">
+            <h2 id="email-heading" class="kontakt-nadpishl">Správa e-mailů</h2>
+            <form id="email-form" class="formularhl">
+                <label for="email-input" class="phl">E-mailová adresa</label>
+                <input id="email-input" name="email" type="email" class="inputhl"
+                       placeholder="vas@email.cz" autocomplete="email" maxlength="254" required>
+                <button id="email-submit" type="submit" class="buttonhl">Uložit e-mail</button>
+            </form>
+            <p id="email-status" class="email-status" role="status" aria-live="polite"></p>
+            <ul id="email-list" class="email-list" aria-label="Uložené e-mailové adresy"></ul>
+        </div>
+    </main>
+
+    <footer class="footerhl">
+        <a href="index.html" class="linkfooterhl">← Zpět na hlavní stránku</a>
+        <p class="pfooterhl">Krematorium VSS © 2024</p>
+    </footer>
+    <script src="emails.js" defer></script>
+</body>
+</html>
